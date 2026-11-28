@@ -140,6 +140,22 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gotsa_official/)
 [![Steam](https://img.shields.io/badge/Steam-1B2838?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/gotsa/)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/gotsa_official)
+
+</div>
+
+---
+
+## ☕ Поддержать
+
+<div align="center">
+
+Если мои заметки, боты или открытые эксперименты оказались полезны — можно угостить меня кофе.  
+Это не обязательно, но приятно и мотивирует писать больше.
+
+<br/>
+
+[![Ko-fi](https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/gotsa_official)
 
 </div>
 
